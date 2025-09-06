@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: SB26-Admin_Server
+server:
+  port: 9090
